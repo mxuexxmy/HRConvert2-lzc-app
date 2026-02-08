@@ -1,0 +1,22 @@
+lzc-sdk-version: "0.1"
+name: HRConvert2
+package: xyz.mxue.hrconvert2
+version: 0.0.1
+description: 一个自托管的拖放式文件转换服务器和文件共享工具，支持445种文件格式，具有4种颜色方案和13种最终用户可选语言。
+homepage: https://github.com/zelon88/HRConvert2
+author: zelon88
+application:
+  subdomain: hrconvertv2
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://app.xyz.mxue.hrconvert2.lzcapp:80/
+services:
+  hrconvert2:
+    image: registry.lazycat.cloud/mxuexxmy/dwaaan/hrconvert2-docker:b893624e4b4dad46
+    user: root
+    binds:
+      - /lzcapp/pkg/content/config.php:/var/www/html/HRProprietary/HRConvert2/config.php

@@ -1,0 +1,29 @@
+{
+  "name": "HRConvert2",
+  "package": "xyz.mxue.hrconvert2",
+  "description": "一个自托管的拖放式文件转换服务器和文件共享工具，支持445种文件格式，具有4种颜色方案和13种最终用户可选语言。",
+  "homepage": "https://github.com/zelon88/HRConvert2",
+  "author": "zelon88",
+  "app_features": [],
+  "subdomain": "hrconvertv2",
+  "version": "0.0.1",
+  "iconPath": "lzc-app-icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "app_8085_80": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_dwaaan_hrconvert2-docker_latest": {
+    "originalImage": "dwaaan/hrconvert2-docker:latest",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/dwaaan/hrconvert2-docker:b893624e4b4dad46",
+    "timestamp": "2025-03-01T15:15:33.116Z"
+  },
+  "app_volume_/var/www/html/HRProprietary/HRConvert2/config.php_action": "useContent"
+}
